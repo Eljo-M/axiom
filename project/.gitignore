@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.cubin
+*.dll
+*.so
+*.exe
+*.obj
+*.o
+*.log
+.venv/
+build/
+dist/

@@ -1,0 +1,361 @@
+{
+  "platform": "linux",
+  "jit": {
+    "route": "cuModuleLoadData/PTX/default",
+    "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+    "driver": 13000,
+    "compute": [
+      12,
+      0
+    ],
+    "cases": 1395,
+    "runs": [
+      {
+        "variant": "original",
+        "source_target": 89,
+        "guards": true,
+        "source": "f74a657b04f0b9f6a59657f54ff5a68f03a8cd760cafe44b80291d97cc7317cf",
+        "outputs": "2b80ac9ddbbddc28ca540d868e9038fbc0302552e7fd759f4edb0b27aab96bdf",
+        "differences": 1
+      },
+      {
+        "variant": "original",
+        "source_target": 120,
+        "guards": true,
+        "source": "b050f32447d890cca63d4a5690e4818f4987dcd9fbd6fe671268c4d441fd35c1",
+        "outputs": "2b80ac9ddbbddc28ca540d868e9038fbc0302552e7fd759f4edb0b27aab96bdf",
+        "differences": 1
+      },
+      {
+        "variant": "fixed",
+        "source_target": 89,
+        "guards": true,
+        "source": "8f8c17f2397e9d0b729352bfdddfd26450f3c3603c9cfb52d50b93653a670fcb",
+        "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+        "differences": 0
+      },
+      {
+        "variant": "fixed",
+        "source_target": 120,
+        "guards": true,
+        "source": "3ba39e0efebe939e2ebfea838c3d5589437ddebcec59e55197f32a110904d014",
+        "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+        "differences": 0
+      },
+      {
+        "variant": "control",
+        "source_target": 89,
+        "guards": true,
+        "source": "2c97296489fbe4ecd5ad676674c6cee441d022d8f4706100c1a22c364553d9d8",
+        "outputs": "8dc07fda14782c4df61c4fba2a59022c89f37363a8b516afb4d69440df5b7236",
+        "differences": 1388
+      },
+      {
+        "variant": "control",
+        "source_target": 120,
+        "guards": true,
+        "source": "43b7b428678a2bcbac1808b146709236781c04b7f4be4a7f33d4855851b7de73",
+        "outputs": "8dc07fda14782c4df61c4fba2a59022c89f37363a8b516afb4d69440df5b7236",
+        "differences": 1388
+      }
+    ]
+  },
+  "builds": [
+    {
+      "compiler": "ptxas",
+      "version": "12.8.93",
+      "sha256": "c960a4f238b17d5c5d3c01ad2bbc1ebd2c5aecc459cb4d223bff10b45f9b8fca",
+      "level": 0,
+      "images": [
+        "0ea3ade8473b65cc7f562a77250c282d746bbf72a82b487f64e0a818b8723356",
+        "5628d432a27f4446b9485072b227816f34ddea78bfbcce1b03f2fe402d707526",
+        "3c793bdf1fe852007436ccfd251030bfa57721ae7fcaa6c61a1d8865b5e3419d",
+        "9d372843ddb68324a8210f8be434be0ef5b6a5995fbb7dca0618ae4fbc94a737",
+        "b031171ad400b3e346772b3789d2fd5fc83683125305eb98bf48a662287f0289",
+        "1d6d14680b8f018751dac840536b01104e6fe4aea7d495a9e2816246c9c52012"
+      ],
+      "result": {
+        "route": "cuModuleLoadData/cubin/SM120",
+        "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "driver": 13000,
+        "compute": [
+          12,
+          0
+        ],
+        "cases": 1395,
+        "runs": [
+          {
+            "variant": "original",
+            "source_target": 89,
+            "guards": true,
+            "source": "f74a657b04f0b9f6a59657f54ff5a68f03a8cd760cafe44b80291d97cc7317cf",
+            "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+            "differences": 0
+          },
+          {
+            "variant": "original",
+            "source_target": 120,
+            "guards": true,
+            "source": "b050f32447d890cca63d4a5690e4818f4987dcd9fbd6fe671268c4d441fd35c1",
+            "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+            "differences": 0
+          },
+          {
+            "variant": "fixed",
+            "source_target": 89,
+            "guards": true,
+            "source": "8f8c17f2397e9d0b729352bfdddfd26450f3c3603c9cfb52d50b93653a670fcb",
+            "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+            "differences": 0
+          },
+          {
+            "variant": "fixed",
+            "source_target": 120,
+            "guards": true,
+            "source": "3ba39e0efebe939e2ebfea838c3d5589437ddebcec59e55197f32a110904d014",
+            "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+            "differences": 0
+          },
+          {
+            "variant": "control",
+            "source_target": 89,
+            "guards": true,
+            "source": "2c97296489fbe4ecd5ad676674c6cee441d022d8f4706100c1a22c364553d9d8",
+            "outputs": "8dc07fda14782c4df61c4fba2a59022c89f37363a8b516afb4d69440df5b7236",
+            "differences": 1388
+          },
+          {
+            "variant": "control",
+            "source_target": 120,
+            "guards": true,
+            "source": "43b7b428678a2bcbac1808b146709236781c04b7f4be4a7f33d4855851b7de73",
+            "outputs": "8dc07fda14782c4df61c4fba2a59022c89f37363a8b516afb4d69440df5b7236",
+            "differences": 1388
+          }
+        ]
+      }
+    },
+    {
+      "compiler": "ptxas",
+      "version": "12.8.93",
+      "sha256": "c960a4f238b17d5c5d3c01ad2bbc1ebd2c5aecc459cb4d223bff10b45f9b8fca",
+      "level": 3,
+      "images": [
+        "b176eb8798ceb804c062f733c401f0678072f2727bbac494d9be78836c348d57",
+        "f2760d0ed24656a2427cb50c868cce0b03591ccd88cc6e75b8d5f256809ee8dd",
+        "3ac0eb28383c911233e6bf4eb66d013ed802624a678dd04e1b53f4b05467ccd4",
+        "237dd2db6bbda2f00594a97f7f7ab007d92451f91206b3f71b880a17c723e922",
+        "6dd9ad86e577ae452ede898d0d30c9041814be724b3120c0735417cafe629dd9",
+        "5fdb7a93af31ee057fee79dfec6c3c651d73e974ceecb9e15aea1b4798dcfee1"
+      ],
+      "result": {
+        "route": "cuModuleLoadData/cubin/SM120",
+        "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "driver": 13000,
+        "compute": [
+          12,
+          0
+        ],
+        "cases": 1395,
+        "runs": [
+          {
+            "variant": "original",
+            "source_target": 89,
+            "guards": true,
+            "source": "f74a657b04f0b9f6a59657f54ff5a68f03a8cd760cafe44b80291d97cc7317cf",
+            "outputs": "2b80ac9ddbbddc28ca540d868e9038fbc0302552e7fd759f4edb0b27aab96bdf",
+            "differences": 1
+          },
+          {
+            "variant": "original",
+            "source_target": 120,
+            "guards": true,
+            "source": "b050f32447d890cca63d4a5690e4818f4987dcd9fbd6fe671268c4d441fd35c1",
+            "outputs": "2b80ac9ddbbddc28ca540d868e9038fbc0302552e7fd759f4edb0b27aab96bdf",
+            "differences": 1
+          },
+          {
+            "variant": "fixed",
+            "source_target": 89,
+            "guards": true,
+            "source": "8f8c17f2397e9d0b729352bfdddfd26450f3c3603c9cfb52d50b93653a670fcb",
+            "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+            "differences": 0
+          },
+          {
+            "variant": "fixed",
+            "source_target": 120,
+            "guards": true,
+            "source": "3ba39e0efebe939e2ebfea838c3d5589437ddebcec59e55197f32a110904d014",
+            "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+            "differences": 0
+          },
+          {
+            "variant": "control",
+            "source_target": 89,
+            "guards": true,
+            "source": "2c97296489fbe4ecd5ad676674c6cee441d022d8f4706100c1a22c364553d9d8",
+            "outputs": "8dc07fda14782c4df61c4fba2a59022c89f37363a8b516afb4d69440df5b7236",
+            "differences": 1388
+          },
+          {
+            "variant": "control",
+            "source_target": 120,
+            "guards": true,
+            "source": "43b7b428678a2bcbac1808b146709236781c04b7f4be4a7f33d4855851b7de73",
+            "outputs": "8dc07fda14782c4df61c4fba2a59022c89f37363a8b516afb4d69440df5b7236",
+            "differences": 1388
+          }
+        ]
+      }
+    },
+    {
+      "compiler": "ptxas-blackwell",
+      "version": "12.9.86",
+      "sha256": "983b0e9283855979f42cebfd80d43f9b6e786eb84f03f7570bf941c4d3a3c461",
+      "level": 0,
+      "images": [
+        "c69bee90c541f80bb0815e7ab55201868d96efc069fc0c9115becfc955f8a46f",
+        "6558f83b8c29ef546d723faa67f9394076dd6f8ddafb9b352b8d4371a5b6c019",
+        "5f5dfb7c881260c0ef355c094b713d8129168cf8d4b2909e35ae40fb9b36f156",
+        "485c988bc66f9e781ee9e7b5377fe7717ad1c79ce542e53ce9877b138ee70d7d",
+        "702ff90df53bd3015d31efae110db42bea12eb90c677bc90b3d4101175f0d9c9",
+        "b853f19dbdd4f7c4e99dfbb3313c98a69abff1208d9623bafcf77137a029cffc"
+      ],
+      "result": {
+        "route": "cuModuleLoadData/cubin/SM120",
+        "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "driver": 13000,
+        "compute": [
+          12,
+          0
+        ],
+        "cases": 1395,
+        "runs": [
+          {
+            "variant": "original",
+            "source_target": 89,
+            "guards": true,
+            "source": "f74a657b04f0b9f6a59657f54ff5a68f03a8cd760cafe44b80291d97cc7317cf",
+            "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+            "differences": 0
+          },
+          {
+            "variant": "original",
+            "source_target": 120,
+            "guards": true,
+            "source": "b050f32447d890cca63d4a5690e4818f4987dcd9fbd6fe671268c4d441fd35c1",
+            "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+            "differences": 0
+          },
+          {
+            "variant": "fixed",
+            "source_target": 89,
+            "guards": true,
+            "source": "8f8c17f2397e9d0b729352bfdddfd26450f3c3603c9cfb52d50b93653a670fcb",
+            "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+            "differences": 0
+          },
+          {
+            "variant": "fixed",
+            "source_target": 120,
+            "guards": true,
+            "source": "3ba39e0efebe939e2ebfea838c3d5589437ddebcec59e55197f32a110904d014",
+            "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+            "differences": 0
+          },
+          {
+            "variant": "control",
+            "source_target": 89,
+            "guards": true,
+            "source": "2c97296489fbe4ecd5ad676674c6cee441d022d8f4706100c1a22c364553d9d8",
+            "outputs": "8dc07fda14782c4df61c4fba2a59022c89f37363a8b516afb4d69440df5b7236",
+            "differences": 1388
+          },
+          {
+            "variant": "control",
+            "source_target": 120,
+            "guards": true,
+            "source": "43b7b428678a2bcbac1808b146709236781c04b7f4be4a7f33d4855851b7de73",
+            "outputs": "8dc07fda14782c4df61c4fba2a59022c89f37363a8b516afb4d69440df5b7236",
+            "differences": 1388
+          }
+        ]
+      }
+    },
+    {
+      "compiler": "ptxas-blackwell",
+      "version": "12.9.86",
+      "sha256": "983b0e9283855979f42cebfd80d43f9b6e786eb84f03f7570bf941c4d3a3c461",
+      "level": 3,
+      "images": [
+        "42bc4aff88c4816d50aa03275ebc5358fdfbc5a38a384a94586bcc010f0adfcf",
+        "ced6829639a8eb831a9074c9ba1f9db973f4f87e1925a8437e20007dac5df472",
+        "7079d58944f4cf967dd559bd059be308110d9558de0d3780889422e3689bc029",
+        "3ff02fb1fdb8a05bb68071951176b3c97e32e0f05ceaf8ee1bd293e7d0b1c31a",
+        "935910b746d2d93bb7c3053487ca09a9b282fa4e382e0a5bf7551f171ff28ebd",
+        "510420ba1eec4304769822ecff611c92b4c0598447fa4518c6de4bfda768b0a6"
+      ],
+      "result": {
+        "route": "cuModuleLoadData/cubin/SM120",
+        "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+        "driver": 13000,
+        "compute": [
+          12,
+          0
+        ],
+        "cases": 1395,
+        "runs": [
+          {
+            "variant": "original",
+            "source_target": 89,
+            "guards": true,
+            "source": "f74a657b04f0b9f6a59657f54ff5a68f03a8cd760cafe44b80291d97cc7317cf",
+            "outputs": "2b80ac9ddbbddc28ca540d868e9038fbc0302552e7fd759f4edb0b27aab96bdf",
+            "differences": 1
+          },
+          {
+            "variant": "original",
+            "source_target": 120,
+            "guards": true,
+            "source": "b050f32447d890cca63d4a5690e4818f4987dcd9fbd6fe671268c4d441fd35c1",
+            "outputs": "2b80ac9ddbbddc28ca540d868e9038fbc0302552e7fd759f4edb0b27aab96bdf",
+            "differences": 1
+          },
+          {
+            "variant": "fixed",
+            "source_target": 89,
+            "guards": true,
+            "source": "8f8c17f2397e9d0b729352bfdddfd26450f3c3603c9cfb52d50b93653a670fcb",
+            "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+            "differences": 0
+          },
+          {
+            "variant": "fixed",
+            "source_target": 120,
+            "guards": true,
+            "source": "3ba39e0efebe939e2ebfea838c3d5589437ddebcec59e55197f32a110904d014",
+            "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+            "differences": 0
+          },
+          {
+            "variant": "control",
+            "source_target": 89,
+            "guards": true,
+            "source": "2c97296489fbe4ecd5ad676674c6cee441d022d8f4706100c1a22c364553d9d8",
+            "outputs": "8dc07fda14782c4df61c4fba2a59022c89f37363a8b516afb4d69440df5b7236",
+            "differences": 1388
+          },
+          {
+            "variant": "control",
+            "source_target": 120,
+            "guards": true,
+            "source": "43b7b428678a2bcbac1808b146709236781c04b7f4be4a7f33d4855851b7de73",
+            "outputs": "8dc07fda14782c4df61c4fba2a59022c89f37363a8b516afb4d69440df5b7236",
+            "differences": 1388
+          }
+        ]
+      }
+    }
+  ]
+}

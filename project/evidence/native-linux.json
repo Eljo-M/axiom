@@ -1,0 +1,9 @@
+{
+  "batches": 1152,
+  "checked": 36864,
+  "localized_controls": 1152,
+  "records": 24,
+  "refusals": 2,
+  "word_bits": 16,
+  "cc": "gcc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0"
+}

@@ -1,0 +1,9 @@
+{
+  "batches": 1152,
+  "checked": 36864,
+  "localized_controls": 1152,
+  "records": 24,
+  "refusals": 2,
+  "word_bits": 16,
+  "cc": "gcc.EXE (Rev8, Built by MSYS2 project) 15.2.0"
+}

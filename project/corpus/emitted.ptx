@@ -1,0 +1,36 @@
+// AXIOM-ZERO Unified PassManager Output (SCCP + Unroll + GVN/Peephole + LICM + ListSched)
+.version 8.7
+.target sm_120a
+.address_size 64
+.visible .entry axiom_s16_pred_accept(.param .u64 p_out, .param .s16 p_a, .param .s16 p_b)
+{
+    .reg .u64 %rd_out;
+    .reg .u32 %r_lt_mask;
+    .reg .u32 %r_eq_mask;
+    .reg .u32 %r_sel32;
+    .reg .u32 %r_res;
+    .reg .s16 %h_a;
+    .reg .s16 %h_b;
+    .reg .s16 %h_abs;
+    .reg .s16 %h_min;
+    .reg .s16 %h_sel;
+    .reg .pred %p_lt;
+    .reg .pred %p_eq;
+    .reg .pred %p_ne;
+    ld.param.u64 %rd_out, [p_out];
+    ld.param.s16 %h_a, [p_a];
+    ld.param.s16 %h_b, [p_b];
+    abs.s16 %h_abs, %h_a;
+    min.s16 %h_min, %h_a, %h_b;
+    setp.lt.s16 %p_lt, %h_a, %h_b;
+    setp.eq.s16 %p_eq, %h_a, %h_b;
+    setp.ne.b16 %p_ne, %h_b, 0;
+    selp.s16 %h_sel, %h_min, %h_abs, %p_lt;
+    selp.u32 %r_eq_mask, 1, 0, %p_eq;
+    set.lt.and.u32.s16 %r_lt_mask, %h_a, %h_b, %p_ne;
+    cvt.s32.s16 %r_sel32, %h_sel;
+    add.u32 %r_res, %r_sel32, %r_eq_mask;
+    xor.b32 %r_res, %r_res, %r_lt_mask;
+    st.global.u32 [%rd_out], %r_res;
+    ret;
+}

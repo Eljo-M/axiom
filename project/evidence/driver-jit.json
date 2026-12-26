@@ -1,0 +1,60 @@
+{
+  "route": "cuModuleLoadData/PTX/default",
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "driver": 13000,
+  "compute": [
+    12,
+    0
+  ],
+  "cases": 1395,
+  "runs": [
+    {
+      "variant": "original",
+      "source_target": 89,
+      "guards": true,
+      "source": "f74a657b04f0b9f6a59657f54ff5a68f03a8cd760cafe44b80291d97cc7317cf",
+      "outputs": "2b80ac9ddbbddc28ca540d868e9038fbc0302552e7fd759f4edb0b27aab96bdf",
+      "differences": 1
+    },
+    {
+      "variant": "original",
+      "source_target": 120,
+      "guards": true,
+      "source": "b050f32447d890cca63d4a5690e4818f4987dcd9fbd6fe671268c4d441fd35c1",
+      "outputs": "2b80ac9ddbbddc28ca540d868e9038fbc0302552e7fd759f4edb0b27aab96bdf",
+      "differences": 1
+    },
+    {
+      "variant": "fixed",
+      "source_target": 89,
+      "guards": true,
+      "source": "8f8c17f2397e9d0b729352bfdddfd26450f3c3603c9cfb52d50b93653a670fcb",
+      "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+      "differences": 0
+    },
+    {
+      "variant": "fixed",
+      "source_target": 120,
+      "guards": true,
+      "source": "3ba39e0efebe939e2ebfea838c3d5589437ddebcec59e55197f32a110904d014",
+      "outputs": "7fcfefdd86f98e589da598168b26414a5ee0c164bceba1c323937ceaeb5dc54a",
+      "differences": 0
+    },
+    {
+      "variant": "control",
+      "source_target": 89,
+      "guards": true,
+      "source": "2c97296489fbe4ecd5ad676674c6cee441d022d8f4706100c1a22c364553d9d8",
+      "outputs": "8dc07fda14782c4df61c4fba2a59022c89f37363a8b516afb4d69440df5b7236",
+      "differences": 1388
+    },
+    {
+      "variant": "control",
+      "source_target": 120,
+      "guards": true,
+      "source": "43b7b428678a2bcbac1808b146709236781c04b7f4be4a7f33d4855851b7de73",
+      "outputs": "8dc07fda14782c4df61c4fba2a59022c89f37363a8b516afb4d69440df5b7236",
+      "differences": 1388
+    }
+  ]
+}

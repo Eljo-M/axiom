@@ -1,0 +1,208 @@
+{
+  "device": "NVIDIA GeForce RTX 5060 Laptop GPU",
+  "ptxas": "7f6f04d25e5a7ab2c07c15e4ef26a07cec08104ebfebf364331fafa8f3c443d6",
+  "seed": 1613,
+  "items": [
+    {
+      "name": "k12_pre",
+      "level": 0,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 0,
+      "guards": true,
+      "ptx_sha256": "ab2e6a4059f1ca486dd27cb94df42e2e58aa3a7786bbdb74390d61f29c40dc09",
+      "cubin_sha256": "22aaec6e49ce9de0935cd46f928cc1f65116928e767c032e4db05d2188a06a61",
+      "output_sha256": "d2bd8a2e6c6bbe9723cc81429ed7047f325906a8f045202521946b3393905fdb"
+    },
+    {
+      "name": "k12_pre",
+      "level": 3,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 0,
+      "guards": true,
+      "ptx_sha256": "ab2e6a4059f1ca486dd27cb94df42e2e58aa3a7786bbdb74390d61f29c40dc09",
+      "cubin_sha256": "88db439ffb0a7e75091122015570fafa9b11ad12faa77e426e968c6a82d58e78",
+      "output_sha256": "d2bd8a2e6c6bbe9723cc81429ed7047f325906a8f045202521946b3393905fdb"
+    },
+    {
+      "name": "k12_post",
+      "level": 0,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 0,
+      "guards": true,
+      "ptx_sha256": "9b36d1a56a9f8c8e3b0d86b36f18f887daaed6ecacb312a348bb297bd74c6724",
+      "cubin_sha256": "22aaec6e49ce9de0935cd46f928cc1f65116928e767c032e4db05d2188a06a61",
+      "output_sha256": "d2bd8a2e6c6bbe9723cc81429ed7047f325906a8f045202521946b3393905fdb"
+    },
+    {
+      "name": "k12_post",
+      "level": 3,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 0,
+      "guards": true,
+      "ptx_sha256": "9b36d1a56a9f8c8e3b0d86b36f18f887daaed6ecacb312a348bb297bd74c6724",
+      "cubin_sha256": "88db439ffb0a7e75091122015570fafa9b11ad12faa77e426e968c6a82d58e78",
+      "output_sha256": "d2bd8a2e6c6bbe9723cc81429ed7047f325906a8f045202521946b3393905fdb"
+    },
+    {
+      "name": "k12_mutant",
+      "level": 0,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 1047,
+      "guards": true,
+      "ptx_sha256": "c2ce5b57145eac702df4816873845598859aaf6259ec5ae65ce336ed78bb1d97",
+      "cubin_sha256": "27773e1a0beffb54119fbf5434846a92dc688e3d2736bb85379780ad89177675",
+      "output_sha256": "51282b23fa09289a5cf3084dcfa0a544a0c5df6866334fe5025fdca12ee62586"
+    },
+    {
+      "name": "k12_mutant",
+      "level": 3,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 1047,
+      "guards": true,
+      "ptx_sha256": "c2ce5b57145eac702df4816873845598859aaf6259ec5ae65ce336ed78bb1d97",
+      "cubin_sha256": "c8dc02f3b9deea62553735804a196307d6621e86408eeaca0668e06a10ff73e9",
+      "output_sha256": "51282b23fa09289a5cf3084dcfa0a544a0c5df6866334fe5025fdca12ee62586"
+    },
+    {
+      "name": "k13_pre",
+      "level": 0,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 0,
+      "guards": true,
+      "ptx_sha256": "3247281b0bb73faa3afd1cbda63f323f173dec54d1f540bf1ee931188eafcf65",
+      "cubin_sha256": "ebb803f4d19bcdca760ced5e9033390c765f3ef5dcaf847b99fb3e270ca4f7d1",
+      "output_sha256": "a07cfcb3c4fd408965cccac490bef8b66c26edf972c116c04d7038207cb60022"
+    },
+    {
+      "name": "k13_pre",
+      "level": 3,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 0,
+      "guards": true,
+      "ptx_sha256": "3247281b0bb73faa3afd1cbda63f323f173dec54d1f540bf1ee931188eafcf65",
+      "cubin_sha256": "8ea463a1ec203cc38d6e9bd3dfdc4e3368f2b7a8d5dfed9ca1524b04dbc6acab",
+      "output_sha256": "a07cfcb3c4fd408965cccac490bef8b66c26edf972c116c04d7038207cb60022"
+    },
+    {
+      "name": "k13_post",
+      "level": 0,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 0,
+      "guards": true,
+      "ptx_sha256": "6173c6bfa5e1c08e5514b656331e763715958c1c237a82dbf4d2e53f93471807",
+      "cubin_sha256": "ebb803f4d19bcdca760ced5e9033390c765f3ef5dcaf847b99fb3e270ca4f7d1",
+      "output_sha256": "a07cfcb3c4fd408965cccac490bef8b66c26edf972c116c04d7038207cb60022"
+    },
+    {
+      "name": "k13_post",
+      "level": 3,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 0,
+      "guards": true,
+      "ptx_sha256": "6173c6bfa5e1c08e5514b656331e763715958c1c237a82dbf4d2e53f93471807",
+      "cubin_sha256": "8ea463a1ec203cc38d6e9bd3dfdc4e3368f2b7a8d5dfed9ca1524b04dbc6acab",
+      "output_sha256": "a07cfcb3c4fd408965cccac490bef8b66c26edf972c116c04d7038207cb60022"
+    },
+    {
+      "name": "k13_mutant",
+      "level": 0,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 1040,
+      "guards": true,
+      "ptx_sha256": "e3ce2a199bb6959bed31c5f3bd1ca1359792e9601615ed43fcde92d682bab542",
+      "cubin_sha256": "665b7ed6679426a057661992d6689e9f5e3d88fe935bae2c4ebb8b427fb14681",
+      "output_sha256": "dcd15d575e791921e6697449d5a49dda9a0622bf9f05eae8fd9d2ffbe56aef64"
+    },
+    {
+      "name": "k13_mutant",
+      "level": 3,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 1040,
+      "guards": true,
+      "ptx_sha256": "e3ce2a199bb6959bed31c5f3bd1ca1359792e9601615ed43fcde92d682bab542",
+      "cubin_sha256": "67ed03e56a8c8d659811c27d082fe850f1fa459085218e91394a68349d315ca2",
+      "output_sha256": "dcd15d575e791921e6697449d5a49dda9a0622bf9f05eae8fd9d2ffbe56aef64"
+    },
+    {
+      "name": "k8_original",
+      "level": 0,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 0,
+      "guards": true,
+      "ptx_sha256": "f74a657b04f0b9f6a59657f54ff5a68f03a8cd760cafe44b80291d97cc7317cf",
+      "cubin_sha256": "0ea3ade8473b65cc7f562a77250c282d746bbf72a82b487f64e0a818b8723356",
+      "output_sha256": "3bb708292ceaea813ca8919faac65147e445400e8457f927f40ccf0172f07516"
+    },
+    {
+      "name": "k8_original",
+      "level": 3,
+      "checked": 4096,
+      "mismatches": 1,
+      "examples": [
+        {
+          "pair": [
+            -32768,
+            -32768
+          ],
+          "expected": 4294934528,
+          "observed": 0
+        }
+      ],
+      "differing_from_signed": 1,
+      "guards": true,
+      "ptx_sha256": "f74a657b04f0b9f6a59657f54ff5a68f03a8cd760cafe44b80291d97cc7317cf",
+      "cubin_sha256": "b176eb8798ceb804c062f733c401f0678072f2727bbac494d9be78836c348d57",
+      "output_sha256": "ffef4a28acb401c8904d4b88c4e016f06b58cc41b1fbadedae4ea55d776e5456"
+    },
+    {
+      "name": "k8_fixed",
+      "level": 0,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 0,
+      "guards": true,
+      "ptx_sha256": "8f8c17f2397e9d0b729352bfdddfd26450f3c3603c9cfb52d50b93653a670fcb",
+      "cubin_sha256": "3c793bdf1fe852007436ccfd251030bfa57721ae7fcaa6c61a1d8865b5e3419d",
+      "output_sha256": "3bb708292ceaea813ca8919faac65147e445400e8457f927f40ccf0172f07516"
+    },
+    {
+      "name": "k8_fixed",
+      "level": 3,
+      "checked": 4096,
+      "mismatches": 0,
+      "examples": [],
+      "differing_from_signed": 0,
+      "guards": true,
+      "ptx_sha256": "8f8c17f2397e9d0b729352bfdddfd26450f3c3603c9cfb52d50b93653a670fcb",
+      "cubin_sha256": "3ac0eb28383c911233e6bf4eb66d013ed802624a678dd04e1b53f4b05467ccd4",
+      "output_sha256": "3bb708292ceaea813ca8919faac65147e445400e8457f927f40ccf0172f07516"
+    }
+  ]
+}

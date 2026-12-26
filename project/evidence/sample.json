@@ -1,0 +1,33 @@
+{
+  "mode": "sample",
+  "reports": [
+    {
+      "script": "replicate.py",
+      "record": "replay.json",
+      "exit": 0,
+      "same_except_time": true,
+      "normalized_sha256": "dcb227a30913c0598ea4e0675f320cdafa127eca37c840751f5f86da9b68ff46"
+    },
+    {
+      "script": "scalar_examples.py",
+      "record": "scalar_examples.json",
+      "exit": 0,
+      "same_except_time": true,
+      "normalized_sha256": "41c6ee840a3e8685bf682e87a119ba826fdde889dd8d81acdfbc487aadc58e47"
+    },
+    {
+      "script": "baseline.py",
+      "record": "baseline.json",
+      "exit": 1,
+      "same_except_time": true,
+      "normalized_sha256": "8e1eb32499281a875d056ef0d9fb325b2213979b59a1ca5f40cc228360280afe"
+    },
+    {
+      "script": "indexed_corpus.py",
+      "record": "sample.json",
+      "exit": 0,
+      "same_except_time": true,
+      "normalized_sha256": "f67c9f817bdf75fa2ab88517aee720bf6078a8a834b6e901f48220cad1b79b17"
+    }
+  ]
+}

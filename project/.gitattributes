@@ -1,0 +1,2 @@
+# Preserve exact source and fixture bytes across operating systems.
+* -text
